@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # PoCL 那一层：编带 tnpu 设备的 PoCL 与 nnrun，拼源码树，在引擎本体加适配模块上用 cocotb 跑 htest/pocl/test_pocl.py。
-# 用法：pocl.sh <输出目录> <gf180mcu-kianv-rv32ima-sv32 仓> <ttsky25a-tinyqv 仓>
+# 用法：pocl.sh <输出目录> <kianv-soc 仓> <tinyqv 仓>
 set -euo pipefail
 cd "$(dirname "$0")/.."
 O=$(realpath -m "$1")

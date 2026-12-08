@@ -8,7 +8,7 @@
 #   npu    引擎的裸机测试：认出引擎、累加器读写、随机全连接与软件逐项比、两层 MLP 认八张 MNIST
 #   image  载荷里的内核带着根文件系统先在 QEMU 上起到 shell（to2610-kvc 的那一关）：镜像坏了一分钟就知道
 #   linux  起到 shell 后跑 mnist：经 /dev/npu 用引擎认同样八张，与软件基线逐项比
-# 用法：chip.sh <输出目录> <gf180mcu-kianv-rv32ima-sv32 仓> <to2610-kvc 仓>。已经跑过 ran asic 的，把输出目录给 CHIP_ASIC。
+# 用法：chip.sh <输出目录> <kianv-soc 仓> <to2610-kvc 仓>。已经跑过 ran asic 的，把输出目录给 CHIP_ASIC。
 # Linux 镜像先用 sw/linux/build.sh 编，位置给 LINUX_IMAGE（默认 build/linux/fw_payload.bin）；没编过就取发布页上的那一份
 set -euo pipefail
 cd "$(dirname "$0")/.."

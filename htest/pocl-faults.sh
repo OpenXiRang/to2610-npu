@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # PoCL 那一层的埋错：tnpu 设备里改掉一处，重编 PoCL、再跑 htest/pocl.sh，每一处都要红；原样要过。
-# 用法：pocl-faults.sh <输出目录> <gf180mcu-kianv-rv32ima-sv32 仓> <ttsky25a-tinyqv 仓>
+# 用法：pocl-faults.sh <输出目录> <kianv-soc 仓> <tinyqv 仓>
 set -u
 cd "$(dirname "$0")/.."
 O=$(realpath -m "$1")

@@ -1,14 +1,14 @@
 """出 sw/npu/model.h：上游 TinyQV 仓里那份两层 MLP 的权重，加几张 MNIST 测试图与 numpy 基线的结果。
 
 模型、预处理（28×28 双线性缩到 12×12、量化到 int4）与基线都直接用上游测试的 utils.py，不另写一份。
-用法：gen.py <ttsky25a-tinyqv 仓> <放 MNIST 的目录> [张数]
+用法：gen.py <tinyqv 仓> <放 MNIST 的目录> [张数]
 """
 import pathlib
 import sys
 
 import numpy as np
 
-T = pathlib.Path(sys.argv[1]) / "third_party/ttsky25a-tinyqv/test"
+T = pathlib.Path(sys.argv[1]) / "third_party/tinyqv/test"
 sys.path.insert(0, str(T))
 from user_peripherals.npu.utils import NumpyModel, dtype_to_bounds, fetch_mnist, resize_bilinear  # noqa: E402
 
